@@ -1901,6 +1901,29 @@ https://d126jq6a1mo2v5.cloudfront.net/rs/videos/699/hls/master.m3u8
 #               4. SINHALA DUBBED TV SERIES
 # ========================================================
 
+# --- Sub Folder: Once Upon A Crime -> Season 1 ---
+#EXTINF:-1 media-type="series" tvg-name="Once Upon A Crime S1 E1" tvg-logo="https://d126jq6a1mo2v5.cloudfront.net/rs/posters/15887/source.webp" group-title="Sinhala Dubbed TV Series" tvg-serie="once_upon_a_crime" serie-title="Once Upon A Crime (2020)" tvg-season="1" tvg-episode="1",Once Upon A Crime S1 E1
+https://d126jq6a1mo2v5.cloudfront.net/rs/videos/2193/master.m3u8
+
+#EXTINF:-1 media-type="series" tvg-name="Once Upon A Crime S1 E2" tvg-logo="https://d126jq6a1mo2v5.cloudfront.net/rs/posters/15887/source.webp" group-title="Sinhala Dubbed TV Series" tvg-serie="once_upon_a_crime" serie-title="Once Upon A Crime (2020)" tvg-season="1" tvg-episode="2",Once Upon A Crime S1 E2
+https://d126jq6a1mo2v5.cloudfront.net/rs/videos/2194/master.m3u8
+
+#EXTINF:-1 media-type="series" tvg-name="Once Upon A Crime S1 E3" tvg-logo="https://d126jq6a1mo2v5.cloudfront.net/rs/posters/15887/source.webp" group-title="Sinhala Dubbed TV Series" tvg-serie="once_upon_a_crime" serie-title="Once Upon A Crime (2020)" tvg-season="1" tvg-episode="3",Once Upon A Crime S1 E3
+https://d126jq6a1mo2v5.cloudfront.net/rs/videos/2195/master.m3u8
+
+#EXTINF:-1 media-type="series" tvg-name="Once Upon A Crime S1 E4" tvg-logo="https://d126jq6a1mo2v5.cloudfront.net/rs/posters/15887/source.webp" group-title="Sinhala Dubbed TV Series" tvg-serie="once_upon_a_crime" serie-title="Once Upon A Crime (2020)" tvg-season="1" tvg-episode="4",Once Upon A Crime S1 E4
+https://d126jq6a1mo2v5.cloudfront.net/rs/videos/2196/master.m3u8
+
+#EXTINF:-1 media-type="series" tvg-name="Once Upon A Crime S1 E5" tvg-logo="https://d126jq6a1mo2v5.cloudfront.net/rs/posters/15887/source.webp" group-title="Sinhala Dubbed TV Series" tvg-serie="once_upon_a_crime" serie-title="Once Upon A Crime (2020)" tvg-season="1" tvg-episode="5",Once Upon A Crime S1 E5
+https://d126jq6a1mo2v5.cloudfront.net/rs/videos/2197/master.m3u8
+
+#EXTINF:-1 media-type="series" tvg-name="Once Upon A Crime S1 E6" tvg-logo="https://d126jq6a1mo2v5.cloudfront.net/rs/posters/15887/source.webp" group-title="Sinhala Dubbed TV Series" tvg-serie="once_upon_a_crime" serie-title="Once Upon A Crime (2020)" tvg-season="1" tvg-episode="6",Once Upon A Crime S1 E6
+https://d126jq6a1mo2v5.cloudfront.net/rs/videos/2198/master.m3u8
+
+#EXTINF:-1 media-type="series" tvg-name="Once Upon A Crime S1 E7" tvg-logo="https://d126jq6a1mo2v5.cloudfront.net/rs/posters/15887/source.webp" group-title="Sinhala Dubbed TV Series" tvg-serie="once_upon_a_crime" serie-title="Once Upon A Crime (2020)" tvg-season="1" tvg-episode="7",Once Upon A Crime S1 E7
+https://d126jq6a1mo2v5.cloudfront.net/rs/videos/2199/master.m3u8
+
+
 # --- Sub Folder: Murder in the Hills -> Season 1 ---
 #EXTINF:-1 media-type="series" tvg-name="Murder in the Hills S1 E1" tvg-logo="https://d126jq6a1mo2v5.cloudfront.net/rs/posters/15684/source.webp" group-title="Sinhala Dubbed TV Series" tvg-serie="murder_in_the_hills" serie-title="Murder in the Hills (2021)" tvg-season="1" tvg-episode="1",Murder in the Hills S1 E1
 https://d126jq6a1mo2v5.cloudfront.net/rs/videos/2168/master.m3u8
@@ -1913,6 +1936,18 @@ https://d126jq6a1mo2v5.cloudfront.net/rs/videos/2170/master.m3u8
 
 #EXTINF:-1 media-type="series" tvg-name="Murder in the Hills S1 E4" tvg-logo="https://d126jq6a1mo2v5.cloudfront.net/rs/posters/15684/source.webp" group-title="Sinhala Dubbed TV Series" tvg-serie="murder_in_the_hills" serie-title="Murder in the Hills (2021)" tvg-season="1" tvg-episode="4",Murder in the Hills S1 E4
 https://d126jq6a1mo2v5.cloudfront.net/rs/videos/2171/master.m3u8
+
+#EXTINF:-1 media-type="series" tvg-name="Murder in the Hills S1 E5" tvg-logo="https://d126jq6a1mo2v5.cloudfront.net/rs/posters/15684/source.webp" group-title="Sinhala Dubbed TV Series" tvg-serie="murder_in_the_hills" serie-title="Murder in the Hills (2021)" tvg-season="1" tvg-episode="5",Murder in the Hills S1 E5
+https://d126jq6a1mo2v5.cloudfront.net/rs/videos/2188/master.m3u8
+
+#EXTINF:-1 media-type="series" tvg-name="Murder in the Hills S1 E6" tvg-logo="https://d126jq6a1mo2v5.cloudfront.net/rs/posters/15684/source.webp" group-title="Sinhala Dubbed TV Series" tvg-serie="murder_in_the_hills" serie-title="Murder in the Hills (2021)" tvg-season="1" tvg-episode="6",Murder in the Hills S1 E6
+https://d126jq6a1mo2v5.cloudfront.net/rs/videos/2189/master.m3u8
+
+#EXTINF:-1 media-type="series" tvg-name="Murder in the Hills S1 E7" tvg-logo="https://d126jq6a1mo2v5.cloudfront.net/rs/posters/15684/source.webp" group-title="Sinhala Dubbed TV Series" tvg-serie="murder_in_the_hills" serie-title="Murder in the Hills (2021)" tvg-season="1" tvg-episode="7",Murder in the Hills S1 E7
+https://d126jq6a1mo2v5.cloudfront.net/rs/videos/2190/master.m3u8
+
+#EXTINF:-1 media-type="series" tvg-name="Murder in the Hills S1 E8" tvg-logo="https://d126jq6a1mo2v5.cloudfront.net/rs/posters/15684/source.webp" group-title="Sinhala Dubbed TV Series" tvg-serie="murder_in_the_hills" serie-title="Murder in the Hills (2021)" tvg-season="1" tvg-episode="8",Murder in the Hills S1 E8
+https://d126jq6a1mo2v5.cloudfront.net/rs/videos/2191/master.m3u8
 
 
 # --- Sub Folder: Live Up to Your Name -> Season 1 ---
