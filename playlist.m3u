@@ -306,6 +306,14 @@ https://cs02.zedacloud.xyz/Mumbai%20Police%20(2013)%20BDRip-720P%20%5BWith%20Sin
 #            2. SINHALA SUBTITLE TV SERIES
 # ========================================================
 
+# --- Sub Folder: Harry Potter and the Philosopher's Stone -> Season 1 ---
+#EXTINF:-1 media-type="series" tvg-name="Harry Potter and the Philosopher's Stone S1 E1" tvg-logo="https://m.media-amazon.com/images/M/MV5BYjZiZDYxYjAtYmUwNy00YTQ5LWFkZmUtZTlhMDE4ODA1ZTM1XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="Sinhala Subtitle TV Series" tvg-serie="harry_potter_philosophers_stone" serie-title="Harry Potter and the Philosopher's Stone" tvg-season="1" tvg-episode="1",Harry Potter and the Philosopher's Stone S1 E1
+https://bot.cinerustreams.com/dashstream/1088/manifest.mpd
+
+#EXTINF:-1 media-type="series" tvg-name="Harry Potter and the Philosopher's Stone S1 E2" tvg-logo="https://m.media-amazon.com/images/M/MV5BYjZiZDYxYjAtYmUwNy00YTQ5LWFkZmUtZTlhMDE4ODA1ZTM1XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="Sinhala Subtitle TV Series" tvg-serie="harry_potter_philosophers_stone" serie-title="Harry Potter and the Philosopher's Stone" tvg-season="1" tvg-episode="2",Harry Potter and the Philosopher's Stone S1 E2
+https://bot.cinerustreams.com/dashstream/1089/manifest.mpd
+
+
 # --- Sub Folder: Iru Dhuruvam -> Season 1 ---
 #EXTINF:-1 media-type="series" tvg-name="Iru Dhuruvam S1 E1" tvg-logo="https://cinesubz.lk/wp-content/uploads/2023/05/Iru-Dhuruvam-TV-S01-and-S02-Complete-342x513.jpg" group-title="Sinhala Subtitle TV Series" tvg-serie="iru_dhuruvam" serie-title="Iru Dhuruvam" tvg-season="1" tvg-episode="1",Iru Dhuruvam S1 E1
 https://cs02.zedacloud.xyz/Iru.Dhuruvam.2019.S01EP01.Tamil.WEB-DL-%5BCineSubz.co%5D-1080p.mp4?play=true
